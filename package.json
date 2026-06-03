@@ -20,6 +20,8 @@
     "@types/node": "^25.9.1"
   },
   "dependencies": {
+    "allure-commandline": "^2.42.0",
+    "allure-playwright": "^3.9.0",
     "bullmq": "^5.78.0"
   }
 }
