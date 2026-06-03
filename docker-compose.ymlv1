@@ -1,0 +1,8 @@
+# Feito com Muito S2 e Muito Café :)
+
+services:
+
+# Redes
+networks:
+  skynet:
+    driver: bridge               # Configuração da rede bridge
