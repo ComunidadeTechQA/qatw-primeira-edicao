@@ -18,5 +18,8 @@
   "devDependencies": {
     "@playwright/test": "^1.60.0",
     "@types/node": "^25.9.1"
+  },
+  "dependencies": {
+    "bullmq": "^5.78.0"
   }
 }
