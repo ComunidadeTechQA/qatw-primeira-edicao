@@ -1,0 +1,27 @@
+{
+  "name": "qatw-primeira-edicao",
+  "version": "1.0.0",
+  "description": "Bem-vindo ao repositório do **QA Tech Week - Primeira Edição**! Aqui você encontrará as instruções para configurar o ambiente, subir os serviços necessários e rodar os testes automatizados com Playwright.",
+  "homepage": "https://github.com/flaviogodoy077/qatw-primeira-edicao#readme",
+  "bugs": {
+    "url": "https://github.com/flaviogodoy077/qatw-primeira-edicao/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flaviogodoy077/qatw-primeira-edicao.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {},
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1"
+  },
+  "dependencies": {
+    "allure-commandline": "^2.42.0",
+    "allure-playwright": "^3.9.0",
+    "bullmq": "^5.78.0"
+  }
+}

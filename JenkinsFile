@@ -1,0 +1,22 @@
+pipeline {
+    agent {
+        docker
+            image 'papitodev/playwright-nj-v1.50.1-noble'
+            //mcr.microsoft.com/playwright:v1.60.0-noble
+            args '--network qatw-primeira-edicao_skynet'
+    }
+
+    stages {
+        stage('Node.js Deps') {
+            steps {
+                sh 'npm install' 
+            }
+        }    
+        stage('E2E Tests') {
+            steps {
+                sh 'npx playwright test'
+                allure commandline: 'allure', includeProperties: false, jdk: '', resultPolicy: 'LEAVE_AS_IS', results: [[path: 'allure-results']]
+            }
+        }
+    }
+}
